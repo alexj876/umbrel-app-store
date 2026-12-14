@@ -1,0 +1,19 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: alexj876-arr-dashboard_server_1
+      APP_PORT: 3000
+
+  server:
+    image: khak1s/arr-dashboard:2.23.0
+    init: true
+    restart: on-failure
+    stop_grace_period: 120s
+    environment:
+      TZ: Asia/Riyadh
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - ${APP_DATA_DIR}/data/config:/config
