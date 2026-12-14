@@ -1,0 +1,25 @@
+manifestVersion: 1
+id: alexj876-arr-dashboard
+name: Arr Dashboard
+tagline: Unified media automation management
+category: media
+version: "2.23.0"
+port: 3100
+description: >-
+  A unified dashboard for managing Sonarr, Radarr,
+  Prowlarr, Lidarr, Plex, Jellyfin, Emby and Seerr.
+  Includes library management, TRaSH Guides,
+  automated hunting and queue management.
+developer: Kha-kis
+website: https://github.com/Kha-kis/arr-dashboard
+submitter: alexj876
+submission: https://github.com/alexj876/umbrel-app-store
+repo: https://github.com/Kha-kis/arr-dashboard
+support: https://github.com/Kha-kis/arr-dashboard/issues
+gallery: []
+releaseNotes: >-
+  Initial Umbrel community package.
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
